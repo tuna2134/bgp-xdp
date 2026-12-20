@@ -1,11 +1,11 @@
 module github.com/bgp-xdp/bgp-xdp
 
-go 1.22.7
+go 1.23
 
 require (
 	github.com/cilium/ebpf v0.17.3
 	github.com/osrg/gobgp/v3 v3.33.0
-	google.golang.org/protobuf v1.33.0
+	google.golang.org/protobuf v1.36.12
 )
 
 require (
